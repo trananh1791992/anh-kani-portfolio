@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trần Tuấn Anh - Senior Software Engineer | System Architect | Technical Lead - Portfolio">
+    <title>Trần Tuấn Anh - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-32x32.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Anh kani</div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Trang chủ</a>
+                <a href="#about" class="nav-link">Về tôi</a>
+                <a href="#skills" class="nav-link">Kỹ năng</a>
+                <a href="#projects" class="nav-link">Dự án</a>
+                <a href="#timeline" class="nav-link">Timeline</a>
+                <a href="#contact" class="nav-link">Liên hệ</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="greeting">Xin chào, tôi là</span>
+                        <span class="name">Trần Tuấn Anh</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        <span class="typed-text"></span>
+                        <span class="cursor"></span>
+                    </p>
+                    <p class="hero-description">
+                        Kỹ sư phần mềm với hơn 10 năm kinh nghiệm trong phát triển, kiến trúc và 
+                        quản lý hệ thống quy mô lớn. Chuyên sâu về Microservices Architecture, 
+                        API Development, và Full-stack Development.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="80">80</div>
+                            <div class="stat-label">Ứng dụng</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="400">0</div>
+                            <div class="stat-label">Người dùng</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="70">70</div>
+                            <div class="stat-label">% Tiết kiệm</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="99.5">0</div>
+                            <div class="stat-label">% Uptime</div>
+                        </div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Xem dự án</a>
+                        <a href="#contact" class="btn btn-outline">Liên hệ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Về tôi</h2>
+                <p class="section-subtitle">Hành trình phát triển từ 2013 đến nay</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Kỹ sư trưởng phát triển hệ thống</h3>
+                    <p>
+                        Từ năm 2018, tôi đã dẫn dắt quá trình tái cấu trúc và hiện đại hóa toàn bộ 
+                        hệ thống quản lý doanh nghiệp. Tôi đã xây dựng một hệ sinh thái 
+                        phần mềm hoàn chỉnh với hơn 80 ứng dụng, phục vụ hơn 700 người dùng.
+                    </p>
+                    <p>
+                        Điểm mạnh của tôi là khả năng kết hợp công nghệ mới nhất (Vue.js, Node-RED, n8n, AI) 
+                        với nhu cầu thực tế của doanh nghiệp, tạo ra các giải pháp vừa hiện đại vừa thiết thực.
+                    </p>
+                    <div class="achievements">
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Giảm 70% thời gian xử lý nghiệp vụ nhờ automation</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Tăng 85% năng suất làm việc với Office Add-ins</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Tiết kiệm 40% chi phí vận hành IT</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Xây dựng và đào tạo team 4 developers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/avatar.png" alt="Trần Tuấn Anh" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kỹ năng chuyên môn</h2>
+                <p class="section-subtitle">Công nghệ và công cụ tôi sử dụng</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Vue.js</span>
+                        <span class="skill-tag">Nuxt.js</span>
+                        <span class="skill-tag">AngularJS</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">HTML5/CSS3</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">C# / ASP.NET Core</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Golang</span>
+                        <span class="skill-tag">GraphQL API</span>
+                        <span class="skill-tag">REST API</span>
+                        <span class="skill-tag">WebAPI</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database & Cloud</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">MS SQL Server</span>
+                        <span class="skill-tag">Oracle</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Redis</span>
+                        <span class="skill-tag">Azure</span>
+                        <span class="skill-tag">Docker</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI & Automation</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">n8n</span>
+                        <span class="skill-tag">Node-RED</span>
+                        <span class="skill-tag">OpenAI API</span>
+                        <span class="skill-tag">Azure AI</span>
+                        <span class="skill-tag">Workflow Automation</span>
+                        <span class="skill-tag">Document Processing</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Integration</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Office Add-in (VSTO)</span>
+                        <span class="skill-tag">Outlook Add-in</span>
+                        <span class="skill-tag">Excel Add-in</span>
+                        <span class="skill-tag">MS Project Add-in</span>
+                        <span class="skill-tag">API Integration</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Xamarin</span>
+                        <span class="skill-tag">MVVMCross</span>
+                        <span class="skill-tag">MVVM Pattern</span>
+                        <span class="skill-tag">Cross-platform</span>
+                        <span class="skill-tag">Unity 3D</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Dự án nổi bật</h2>
+                <p class="section-subtitle">Những dự án tôi tự hào nhất</p>
+            </div>
+
+            <!-- Featured Project: Application Center -->
+            <div class="featured-project">
+                <!-- <div class="project-image">
+                    <img src="images/application-center.png" alt="Application Center Ecosystem">
+                    <div class="project-overlay">
+                        <span class="project-badge">Featured</span>
+                    </div>
+                </div> -->
+                <div class="project-details">
+                    <h3>Application Center Ecosystem</h3>
+                    <p class="project-description">
+                        Hệ sinh thái tích hợp 80+ ứng dụng quản lý doanh nghiệp, bao gồm CRM, HRM, PMS, 
+                        và các module chuyên biệt. Nền tảng này phục vụ hơn 700 người dùng với uptime 99.5%.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">Nuxt.js</span>
+                        <span class="tech-tag">GraphQL</span>
+                        <span class="tech-tag">C#</span>
+                        <span class="tech-tag">MS SQL</span>
+                        <span class="tech-tag">Azure</span>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat">
+                            <strong>80+</strong>
+                            <span>Applications</span>
+                        </div>
+                        <div class="stat">
+                            <strong>400+</strong>
+                            <span>Users</span>
+                        </div>
+                        <div class="stat">
+                            <strong>70%</strong>
+                            <span>Time Saved</span>
+                        </div>
+                        <div class="stat">
+                            <strong>99.5%</strong>
+                            <span>Uptime</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Other Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1: CRM với Outlook Add-in -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h3>CRM System với Outlook Add-in</h3>
+                    <p>
+                        Hệ thống quản lý khách hàng tích hợp sâu với Outlook, đồng bộ tự động email, 
+                        appointment và task. Tăng 60% năng suất làm việc.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag-sm">AngularJS → Vue.js</span>
+                        <span class="tech-tag-sm">C# VSTO</span>
+                        <span class="tech-tag-sm">GraphQL</span>
+                    </div>
+                    <div class="project-impact">
+                        <span><i class="fas fa-chart-line"></i> +40% hiệu quả</span>
+                        <span><i class="fas fa-rocket"></i> +60% năng suất</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: PMS với Office Add-ins -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>PMS với Excel/MS Project Add-ins</h3>
+                    <p>
+                        Hệ thống quản lý dự án toàn diện với Add-ins cho Excel và MS Project. 
+                        Hỗ trợ procurement, manufacturing, progress tracking và cost control.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag-sm">Vue/Nuxt</span>
+                        <span class="tech-tag-sm">Office VSTO</span>
+                        <span class="tech-tag-sm">Node-RED</span>
+                    </div>
+                    <div class="project-impact">
+                        <span><i class="fas fa-clock"></i> -50% thời gian nhập liệu</span>
+                        <span><i class="fas fa-tasks"></i> -60% xử lý nghiệp vụ</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: AI Workflow Automation -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Workflow Automation với n8n</h3>
+                    <p>
+                        Tự động hóa quy trình nghiệp vụ với AI: phân loại document, email classification, 
+                        chatbot support, data analysis và predictive maintenance.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag-sm">n8n</span>
+                        <span class="tech-tag-sm">OpenAI API</span>
+                        <span class="tech-tag-sm">Azure AI</span>
+                    </div>
+                    <div class="project-impact">
+                        <span><i class="fas fa-robot"></i> -30% công việc thủ công</span>
+                        <span><i class="fas fa-check-double"></i> Tăng độ chính xác</span>
+                    </div>
+                </div>
+
+                <!-- Project 4: Partner Portal -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Partner Portal</h3>
+                    <p>
+                        Cổng thông tin cho nhà cung cấp và thầu phụ. Quản lý đối tác, theo dõi dự án, 
+                        đơn hàng, thanh toán và trao đổi tài liệu tự động.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag-sm">Vue/Nuxt</span>
+                        <span class="tech-tag-sm">GraphQL</span>
+                        <span class="tech-tag-sm">n8n</span>
+                    </div>
+                    <div class="project-impact">
+                        <span><i class="fas fa-comments"></i> -50% thời gian trao đổi</span>
+                        <span><i class="fas fa-eye"></i> Minh bạch hóa</span>
+                    </div>
+                </div>
+
+                <!-- Project 5: HRM System -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>HRM System</h3>
+                    <p>
+                        Hệ thống quản lý nhân sự toàn diện: hồ sơ nhân viên, chấm công, nghỉ phép, 
+                        tính lương, KPI, tuyển dụng với workflow automation.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag-sm">Vue/Nuxt</span>
+                        <span class="tech-tag-sm">GraphQL</span>
+                        <span class="tech-tag-sm">Node-RED</span>
+                    </div>
+                    <div class="project-impact">
+                        <span><i class="fas fa-calendar-check"></i> Tự động hóa workflow</span>
+                        <span><i class="fas fa-chart-bar"></i> KPI tracking</span>
+                    </div>
+                </div>
+
+                <!-- Project 6: Healthcare Mobile App -->
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>HIS Mobile Application</h3>
+                    <p>
+                        Ứng dụng quản lý khám bệnh trên mobile cho Bệnh viện Quận Thủ Đức. 
+                        Cross-platform với Xamarin, MVVM architecture.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag-sm">Xamarin</span>
+                        <span class="tech-tag-sm">MVVMCross</span>
+                        <span class="tech-tag-sm">Oracle</span>
+                    </div>
+                    <div class="project-impact">
+                        <span><i class="fas fa-mobile-alt"></i> Cross-platform</span>
+                        <span><i class="fas fa-hospital"></i> Healthcare</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hành trình sự nghiệp</h2>
+                <p class="section-subtitle">Từ 2013 đến nay</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2018 - Nay</span>
+                        <h3>Kỹ sư trưởng phát triển hệ thống</h3>
+                        <h4>TTT Corporation</h4>
+                        <p>
+                            Lãnh đạo tái cấu trúc và hiện đại hóa toàn bộ hệ thống quản lý doanh nghiệp. 
+                            Xây dựng hệ sinh thái 80+ ứng dụng, quản lý team 4 developers.
+                        </p>
+                        <div class="timeline-phases">
+                            <div class="phase">
+                                <strong>Phase 1 (2018-2020):</strong> Tái cấu trúc & xây dựng nền tảng
+                            </div>
+                            <div class="phase">
+                                <strong>Phase 2 (2021-2024):</strong> Mô hình hóa & nâng cấp công nghệ
+                            </div>
+                            <div class="phase">
+                                <strong>Phase 3 (2025-Nay):</strong> Tối ưu hóa với AI
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2016 - 2018</span>
+                        <h3>Lập trình viên</h3>
+                        <h4>Bệnh viện Quận Thủ Đức</h4>
+                        <p>
+                            Phát triển API quản lý bệnh án, ứng dụng mobile khám bệnh, hệ thống 
+                            quản lý hồ sơ sức khỏe và triển khai chữ ký điện tử.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2013 - 2016</span>
+                        <h3>Lập trình viên tự do</h3>
+                        <h4>Freelance & JITS Company</h4>
+                        <p>
+                            Thiết kế website, phát triển ứng dụng quản lý cho trường đại học, 
+                            làm việc với hệ thống ngân hàng và phát triển game Android.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021</span>
+                        <h3>Kỹ sư Công nghệ Thông tin</h3>
+                        <h4>Đại học Mở Hà Nội</h4>
+                        <p>Tốt nghiệp loại Giỏi với GPA 3.55/4.0</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2013</span>
+                        <h3>DNIIT Software Development</h3>
+                        <h4>NIIT</h4>
+                        <p>Tốt nghiệp loại A (Nổi bật) với GPA 3.58/4.0</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Liên hệ</h2>
+                <p class="section-subtitle">Hãy kết nối với tôi</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:trantuananh.niit@gmail.com">trantuananh.niit@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Điện thoại</h3>
+                            <a href="tel:+84786070008">0786 070 008</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Địa chỉ</h3>
+                            <p>Phường Tam Bình, Thành phố Hồ Chí Minh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <h3>Tải CV của tôi</h3>
+                    <p>Xem chi tiết kinh nghiệm và kỹ năng của tôi</p>
+                    <a href="CV_TranTuanAnh.pdf" download class="btn btn-primary">
+                        <i class="fas fa-download"></i> Tải CV (PDF)
+                    </a>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/anh-kani/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <!-- <a href="#" class="social-link"><i class="fab fa-github"></i></a> -->
+                        <a href="https://www.facebook.com/trananh.kani/" class="social-link"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Trần Tuấn Anh. All rights reserved.</p>
+            <p>Senior Software Engineer | System Architect | Technical Lead</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
